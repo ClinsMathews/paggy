@@ -1,0 +1,26 @@
+.animated-background-container {
+        position: relative;
+        overflow: hidden; /* Hide overflowing animation parts */
+    }
+
+    .animated-background-container::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-image: linear-gradient(45deg, #33a1E0, #FFF9AF);
+        animation: gradient-animation 10s infinite alternate;
+        z-index: -1; /* Place behind content */
+    }
+
+    @keyframes gradient-animation {
+        from { background-position: 0% 0%; }
+        to { background-position: 100% 100%; }
+    }
+    #pagg{
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
